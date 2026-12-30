@@ -1,0 +1,14 @@
+{
+  "default": {
+    "paths": ["features/**/*.feature"],
+    "require": [
+      "support/**/*.ts",
+      "steps/**/*.ts"
+    ],
+    "requireModule": ["tsx"],
+    "format": [
+      "summary",
+      "progress-bar"
+    ]
+  }
+}
